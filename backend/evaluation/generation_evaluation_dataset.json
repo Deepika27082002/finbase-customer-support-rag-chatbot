@@ -1,0 +1,97 @@
+
+[
+  {
+    "id": "G001",
+    "category": "Credit Cards",
+    "question": "What are the cashback and lounge benefits of the FinBase Luxe Credit Card?",
+    "expected_answer": "The FinBase Luxe Credit Card offers 2% cashback on online purchases, 1% cashback on offline purchases, and four complimentary domestic airport lounge visits per calendar year, with a maximum of one visit per quarter.",
+    "expected_facts": [
+      "2% online cashback",
+      "1% offline cashback",
+      "4 complimentary domestic lounge visits",
+      "maximum 1 lounge visit per quarter"
+    ],
+    "expected_sources": [
+      {"source": "sample_3.pdf", "page": 2}
+    ],
+    "answerable": true
+  },
+  {
+    "id": "G002",
+    "category": "Savings Accounts",
+    "question": "How can I open a savings account with FinBase?",
+    "expected_answer": "Customers can open a savings account through paperless digital onboarding using Aadhaar OTP and Video KYC.",
+    "expected_facts": [
+      "paperless digital onboarding",
+      "Aadhaar OTP",
+      "Video KYC"
+    ],
+    "expected_sources": [
+      {"source": "sample_4.pdf", "page": 1}
+    ],
+    "answerable": true
+  },
+  {
+    "id": "G003",
+    "category": "Personal Loans",
+    "question": "What repayment tenures are available for personal loans?",
+    "expected_answer": "The available personal loan repayment tenures are 12, 24, 36, 48, and 60 months.",
+    "expected_facts": [
+      "12 months",
+      "24 months",
+      "36 months",
+      "48 months",
+      "60 months"
+    ],
+    "expected_sources": [
+      {"source": "sample_5.pdf", "page": 11}
+    ],
+    "answerable": true
+  },
+  {
+    "id": "G004",
+    "category": "Fixed Deposits",
+    "question": "What is the minimum deposit required to open a fixed deposit?",
+    "expected_answer": "The minimum deposit amount is specified in the FinBase fixed deposit policy.",
+    "expected_facts": [
+      "minimum fixed deposit amount"
+    ],
+    "expected_sources": [
+      {"source": "sample_1.pdf", "page": 1}
+    ],
+    "answerable": true
+  },
+  {
+    "id": "G005",
+    "category": "KYC, Compliance and Security",
+    "question": "What is the customer's liability if an unauthorized transaction is reported within three calendar days?",
+    "expected_answer": "The customer has zero liability under the specified conditions when the unauthorized transaction is reported within three calendar days.",
+    "expected_facts": [
+      "zero customer liability",
+      "reported within 3 calendar days",
+      "specified conditions"
+    ],
+    "expected_sources": [
+      {"source": "sample_6.pdf", "page": 2}
+    ],
+    "answerable": true
+  },
+  {
+    "id": "G006",
+    "category": "Credit Cards",
+    "question": "What is the exact annual fee for the FinBase Luxe Credit Card?",
+    "expected_answer": "",
+    "expected_facts": [],
+    "expected_sources": [],
+    "answerable": false
+  },
+  {
+    "id": "G007",
+    "category": "Personal Loans",
+    "question": "What is the guaranteed personal loan approval time for every customer?",
+    "expected_answer": "",
+    "expected_facts": [],
+    "expected_sources": [],
+    "answerable": false
+  }
+]

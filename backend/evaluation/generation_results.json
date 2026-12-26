@@ -1,0 +1,222 @@
+{
+    "total_dataset_questions": 7,
+    "successfully_evaluated": 7,
+    "failed_questions": 0,
+    "evaluation_metrics": {
+        "total_questions": 7,
+        "answerability_accuracy": 0.857,
+        "average_expected_fact_match": 0.32,
+        "source_page_accuracy": 1.0
+    },
+    "question_results": [
+        {
+            "id": "G001",
+            "question": "What are the cashback and lounge benefits of the FinBase Luxe Credit Card?",
+            "expected_answerable": true,
+            "actual_answerable": true,
+            "answerability_correct": true,
+            "answer": "The FinBase Luxe Credit Card offers the following cashback and lounge benefits: \n- Rewards: 2.0% cashback on online e-commerce transactions and 1.0% cashback on in-store offline POS swipes.\n- Airport Lounge Access: 4 complimentary domestic airport lounge visits per calendar year (strictly capped at 1 visit per calendar quarter).",
+            "fact_evaluation": {
+                "matched": 0,
+                "total": 4,
+                "score": 0.0,
+                "matched_facts": [],
+                "missing_facts": [
+                    "2% online cashback",
+                    "1% offline cashback",
+                    "4 complimentary domestic lounge visits",
+                    "maximum 1 lounge visit per quarter"
+                ]
+            },
+            "source_evaluation": {
+                "correct": true,
+                "matched_sources": [
+                    {
+                        "source": "sample_3.pdf",
+                        "page": 2
+                    }
+                ],
+                "missing_sources": []
+            },
+            "retrieved_count": 15,
+            "reranked_count": 5,
+            "model": "gemini-3.5-flash-lite"
+        },
+        {
+            "id": "G002",
+            "question": "How can I open a savings account with FinBase?",
+            "expected_answerable": true,
+            "actual_answerable": true,
+            "answerability_correct": true,
+            "answer": "You can open a savings account with FinBase through paperless digital onboarding using Aadhaar OTP and Video KYC in under 5 minutes.",
+            "fact_evaluation": {
+                "matched": 3,
+                "total": 3,
+                "score": 1.0,
+                "matched_facts": [
+                    "paperless digital onboarding",
+                    "Aadhaar OTP",
+                    "Video KYC"
+                ],
+                "missing_facts": []
+            },
+            "source_evaluation": {
+                "correct": true,
+                "matched_sources": [
+                    {
+                        "source": "sample_4.pdf",
+                        "page": 1
+                    }
+                ],
+                "missing_sources": []
+            },
+            "retrieved_count": 15,
+            "reranked_count": 5,
+            "model": "gemini-3.5-flash-lite"
+        },
+        {
+            "id": "G003",
+            "question": "What repayment tenures are available for personal loans?",
+            "expected_answerable": true,
+            "actual_answerable": true,
+            "answerability_correct": true,
+            "answer": "FinBase offers various repayment tenures for personal loans depending on the loan slab: PL-MICRO offers 12, 18, and 24 months; PL-CORE offers 12, 24, 36, and 48 months; PL-PRIME offers 24, 36, 48, and 60 months; and PL-EXECUTIVE offers 36, 48, and 60 months. Additionally, tenure options of 12, 24, 36, 48, and 60 months are applicable for retail borrowers under loan tier code PL-02.",
+            "fact_evaluation": {
+                "matched": 3,
+                "total": 5,
+                "score": 0.6,
+                "matched_facts": [
+                    "24 months",
+                    "48 months",
+                    "60 months"
+                ],
+                "missing_facts": [
+                    "12 months",
+                    "36 months"
+                ]
+            },
+            "source_evaluation": {
+                "correct": true,
+                "matched_sources": [
+                    {
+                        "source": "sample_5.pdf",
+                        "page": 11
+                    }
+                ],
+                "missing_sources": []
+            },
+            "retrieved_count": 15,
+            "reranked_count": 5,
+            "model": "gemini-3.5-flash-lite"
+        },
+        {
+            "id": "G004",
+            "question": "What is the minimum deposit required to open a fixed deposit?",
+            "expected_answerable": true,
+            "actual_answerable": true,
+            "answerability_correct": true,
+            "answer": "The minimum deposit required to open a digital Fixed Deposit is I1,000 per booking.",
+            "fact_evaluation": {
+                "matched": 0,
+                "total": 1,
+                "score": 0.0,
+                "matched_facts": [],
+                "missing_facts": [
+                    "minimum fixed deposit amount"
+                ]
+            },
+            "source_evaluation": {
+                "correct": true,
+                "matched_sources": [
+                    {
+                        "source": "sample_1.pdf",
+                        "page": 1
+                    }
+                ],
+                "missing_sources": []
+            },
+            "retrieved_count": 15,
+            "reranked_count": 5,
+            "model": "gemini-3.5-flash-lite"
+        },
+        {
+            "id": "G005",
+            "question": "What is the customer's liability if an unauthorized transaction is reported within three calendar days?",
+            "expected_answerable": true,
+            "actual_answerable": true,
+            "answerability_correct": true,
+            "answer": "If third-party electronic fraud or an unauthorized transaction is reported within three calendar days of receiving the transaction alert, the customer has Zero Liability and is eligible for a 100% refund.",
+            "fact_evaluation": {
+                "matched": 0,
+                "total": 3,
+                "score": 0.0,
+                "matched_facts": [],
+                "missing_facts": [
+                    "zero customer liability",
+                    "reported within 3 calendar days",
+                    "specified conditions"
+                ]
+            },
+            "source_evaluation": {
+                "correct": true,
+                "matched_sources": [
+                    {
+                        "source": "sample_6.pdf",
+                        "page": 2
+                    }
+                ],
+                "missing_sources": []
+            },
+            "retrieved_count": 15,
+            "reranked_count": 5,
+            "model": "gemini-3.5-flash-lite"
+        },
+        {
+            "id": "G006",
+            "question": "What is the exact annual fee for the FinBase Luxe Credit Card?",
+            "expected_answerable": false,
+            "actual_answerable": true,
+            "answerability_correct": false,
+            "answer": "The exact annual fee for the FinBase Luxe Credit Card is I999 + 18% GST.",
+            "fact_evaluation": {
+                "matched": 0,
+                "total": 0,
+                "score": null,
+                "matched_facts": [],
+                "missing_facts": []
+            },
+            "source_evaluation": {
+                "correct": null,
+                "matched_sources": [],
+                "missing_sources": []
+            },
+            "retrieved_count": 15,
+            "reranked_count": 5,
+            "model": "gemini-3.5-flash-lite"
+        },
+        {
+            "id": "G007",
+            "question": "What is the guaranteed personal loan approval time for every customer?",
+            "expected_answerable": false,
+            "actual_answerable": false,
+            "answerability_correct": true,
+            "answer": "I'm sorry, but the available FinBase documents do not contain enough information to answer this question.",
+            "fact_evaluation": {
+                "matched": 0,
+                "total": 0,
+                "score": null,
+                "matched_facts": [],
+                "missing_facts": []
+            },
+            "source_evaluation": {
+                "correct": null,
+                "matched_sources": [],
+                "missing_sources": []
+            },
+            "retrieved_count": 15,
+            "reranked_count": 3,
+            "model": "gemini-3.5-flash-lite"
+        }
+    ],
+    "errors": []
+}

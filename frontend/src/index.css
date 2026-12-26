@@ -1,0 +1,74 @@
+:root {
+  --bg-canvas: #f8f8f6;
+  --bg-surface: #ffffff;
+  --bg-subtle: #efefea;
+  --bg-hover: #f2f1ec;
+
+  --border: #e6e5e0;
+  --border-strong: #cfcec7;
+
+  --ink: #171715;
+  --ink-secondary: #52524c;
+  --ink-muted: #787870;
+
+  --brand: #162b3c;
+  --brand-hover: #1f3b52;
+
+  --warn-bg: #faf6ec;
+  --warn-border: #e7dec3;
+  --warn-ink: #72591f;
+
+  --err-bg: #fcf4f4;
+  --err-border: #edd0d0;
+  --err-ink: #8c2626;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink);
+  background: var(--bg-canvas);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+textarea,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+
+button:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "Q001",
+    "category": "Fixed Deposits",
+    "question": "What is the minimum deposit required to open a fixed deposit?",
+    "relevant_documents": [
+      {"source": "sample_1.pdf", "page": 1}
+    ]
+  },
+  {
+    "id": "Q002",
+    "category": "Credit Cards",
+    "question": "What are the cashback and lounge benefits of the FinBase Luxe Credit Card?",
+    "relevant_documents": [
+      {"source": "sample_3.pdf", "page": 2}
+    ]
+  },
+  {
+    "id": "Q003",
+    "category": "Savings Accounts",
+    "question": "How can I open a savings account with FinBase?",
+    "relevant_documents": [
+      {"source": "sample_4.pdf", "page": 1}
+    ]
+  },
+  {
+    "id": "Q004",
+    "category": "Personal Loans",
+    "question": "What repayment tenures are available for personal loans?",
+    "relevant_documents": [
+      {"source": "sample_5.pdf", "page": 11}
+    ]
+  },
+  {
+    "id": "Q005",
+    "category": "KYC, Compliance and Security",
+    "question": "What is the customer's liability if an unauthorized transaction is reported within three calendar days?",
+    "relevant_documents": [
+      {"source": "sample_6.pdf", "page": 2}
+    ]
+  }
+]
